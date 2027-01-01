@@ -21,6 +21,14 @@
 
 Ye project customers ke purchase behavior ko analyze karta hai aur teen alag format ke data se Machine Learning ke liye dataset taiyar karta hai. Abhi koi model train nahi kiya gaya hai.
 
+## 🗺️ Project Architecture
+
+<div align="center">
+
+[![Architecture diagram](https://gitdiagram.com/mukesh-kote-official/customer_purchase_behavior_analyzer/diagram.png)](https://gitdiagram.com/mukesh-kote-official/customer_purchase_behavior_analyzer)
+
+</div>
+
 ## 📊 Dataset
 
 Data educational practice ke liye hai.
