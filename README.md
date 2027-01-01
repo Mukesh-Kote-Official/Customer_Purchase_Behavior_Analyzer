@@ -154,7 +154,7 @@ Customer_Purchase_Behavior_Analyzer/
 │   ├── sales_data.json
 │   ├── inventory.sql
 │   └── Clean_data
-│            ├── final_cleaned_dataset
+│           └── final_cleaned_dataset
 │ 
 ├── summary_report.pdf                      
 ├── eda_report.html                         
